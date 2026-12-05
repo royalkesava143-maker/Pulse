@@ -1,0 +1,27 @@
+﻿# .NET build outputs
+**/bin/
+**/obj/
+**/TestResults/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Node and Expo
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+
+# Local environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
