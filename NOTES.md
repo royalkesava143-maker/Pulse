@@ -80,3 +80,20 @@ the change. The warning no longer appeared in the new logs.
 - Background call monitoring
 - Dependency security updates
 
+
+## AI-Generated Code Review and Correction
+
+The initial AI-generated mobile implementation contained a hardcoded backend IP address, which limited portability across different development environments.
+
+I updated the application to support environment-based API configuration using EXPO_PUBLIC_API_URL, created an .env.example file, and excluded local environment configuration from version control.
+
+I manually verified the correction by restarting the application and testing OTP authentication, wallet top-up, call connectivity, and server-side billing.
+
+This improved portability and maintainability.
+
+## Development and Validation
+
+AI tools assisted with initial code generation, implementation suggestions, and automated test development. I performed local configuration, dependency installation, application execution, functional testing, troubleshooting, and GitHub repository management.
+
+All five automated billing tests passed successfully.
+
